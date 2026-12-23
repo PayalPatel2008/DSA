@@ -1,4 +1,4 @@
-public class Star {
+ class Star {
     public static void main(String[] args) {
         int n = 4;
         int m = 5;

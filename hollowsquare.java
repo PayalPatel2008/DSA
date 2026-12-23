@@ -1,4 +1,4 @@
-public class Hollowsquare {
+class Hollowsquare {
     public static void main(String[] args) {
 
         int n = 5;
